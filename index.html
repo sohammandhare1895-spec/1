@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>HarvesterConnect | India's Premier Harvester Operator Marketplace</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <!-- Favicon (using logo from the URL you provided - if accessible, else a tractor icon) -->
+    <link rel="icon" type="image/png" href="https://kommodo.ai/i/4PwYdMEPvCqHtAJyiFYr">
+</head>
+<body>
+    <div id="toastContainer"></div>
+
+    <nav class="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <a href="index.html">
+                    <img src="https://kommodo.ai/i/4PwYdMEPvCqHtAJyiFYr" alt="HarvesterConnect Logo" class="logo-img" onerror="this.src='https://via.placeholder.com/40x40?text=HC'">
+                    <span>Harvester<span class="highlight">Connect</span></span>
+                </a>
+            </div>
+            <div class="menu-toggle" id="mobileMenuToggle">
+                <i class="fas fa-bars"></i>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#how-it-works">How It Works</a></li>
+                <li><a href="#stats">Stats</a></li>
+                <li><a href="#testimonials">Testimonials</a></li>
+            </ul>
+            <div class="nav-buttons" id="navButtons">
+                <a href="login.html" class="btn-outline">Login</a>
+                <a href="register.html" class="btn-primary">Register</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Background Image -->
+    <section class="hero" style="background-image: linear-gradient(135deg, rgba(0,0,0,0.7), rgba(0,0,0,0.5)), url('https://kommodo.ai/i/XCLG3dJ6jHAirZ1BMafw'); background-size: cover; background-position: center 30%;">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <div class="hero-badge">India's Fastest Growing Agri-Tech Platform</div>
+                <h1>Connect with <span class="gradient-text">Skilled Harvester Operators</span> in Minutes</h1>
+                <p>Eliminate operator shortage during peak harvest seasons. Join 10,000+ verified operators and 5,000+ farm owners across 15+ states.</p>
+                <div class="hero-buttons">
+                    <a href="register.html?type=owner" class="btn-primary btn-large">I'm a Harvester Owner <i class="fas fa-arrow-right"></i></a>
+                    <a href="register.html?type=operator" class="btn-outline btn-large">I'm an Operator <i class="fas fa-user-check"></i></a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item"><span class="stat-number" data-target="10000">0</span><span class="stat-label">+ Active Operators</span></div>
+                    <div class="stat-item"><span class="stat-number" data-target="5000">0</span><span class="stat-label">+ Happy Owners</span></div>
+                    <div class="stat-item"><span class="stat-number" data-target="50000">0</span><span class="stat-label">+ Jobs Completed</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="features" class="features section-padding">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Platform Capabilities</span>
+                <h2>Everything You Need for Seamless Harvest Operations</h2>
+                <p>Built specifically for the unique challenges of the Indian agricultural landscape</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card"><div class="feature-icon"><i class="fas fa-user-shield"></i></div><h3>Verified Profiles</h3><p>Aadhaar, PAN, and license verification for all operators. Background checked for trust.</p></div>
+                <div class="feature-card"><div class="feature-icon"><i class="fas fa-map-marked-alt"></i></div><h3>Nearby Discovery</h3><p>Find operators within 50km radius. Smart filters based on experience, rating, and machine type.</p></div>
+                <div class="feature-card"><div class="feature-icon"><i class="fas fa-file-invoice-dollar"></i></div><h3>Instant Job Posting</h3><p>Post harvest requirements in under 2 minutes. Get bids from multiple operators.</p></div>
+                <div class="feature-card"><div class="feature-icon"><i class="fas fa-comment-dots"></i></div><h3>In-App Communication</h3><p>Real-time chat, call requests, and automated reminders. Never miss a deadline.</p></div>
+                <div class="feature-card"><div class="feature-icon"><i class="fas fa-phone-alt"></i></div><h3>OTP Security</h3><p>Two-factor authentication via SMS/Email. Secure login and transaction verification.</p></div>
+                <div class="feature-card"><div class="feature-icon"><i class="fas fa-star-of-life"></i></div><h3>Rating & Escrow</h3><p>Post-job rating system and secure payment escrow for complete peace of mind.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="how-it-works" class="how-it-works section-padding bg-light">
+        <div class="container">
+            <div class="section-header"><span class="section-tag">Simple Process</span><h2>Get Harvesting in 4 Easy Steps</h2><p>From posting a requirement to harvest completion – we streamline it all</p></div>
+            <div class="steps-grid">
+                <div class="step-card"><div class="step-number">1</div><i class="fas fa-user-plus step-icon"></i><h3>Create Profile</h3><p>Sign up as Owner or Operator. Complete your KYC and verification.</p></div>
+                <div class="step-card"><div class="step-number">2</div><i class="fas fa-tasks step-icon"></i><h3>Post / Find Job</h3><p>Owners post harvest details. Operators browse and apply.</p></div>
+                <div class="step-card"><div class="step-number">3</div><i class="fas fa-handshake step-icon"></i><h3>Connect & Confirm</h3><p>Chat, negotiate, and confirm the assignment. Schedule the harvest.</p></div>
+                <div class="step-card"><div class="step-number">4</div><i class="fas fa-tractor step-icon"></i><h3>Complete & Rate</h3><p>Execute harvest. Release payment and rate each other.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="stats" class="stats-showcase section-padding">
+        <div class="container"><div class="stats-wrapper"><div class="stat-block"><i class="fas fa-tractor"></i><div><span class="counter" data-target="12500">0</span><p>Operators Onboarded</p></div></div><div class="stat-block"><i class="fas fa-map-marker-alt"></i><div><span class="counter" data-target="18">0</span><p>States Covered</p></div></div><div class="stat-block"><i class="fas fa-calendar-week"></i><div><span class="counter" data-target="99">0</span><p>Match Success Rate</p></div></div><div class="stat-block"><i class="fas fa-rupee-sign"></i><div><span class="counter" data-target="15000">0</span><p>Avg Operator Earnings</p></div></div></div></div>
+    </section>
+
+    <footer class="footer"><div class="container"><div class="footer-grid"><div class="footer-col"><div class="logo"><img src="https://kommodo.ai/i/4PwYdMEPvCqHtAJyiFYr" alt="logo" style="width:40px"> <span>HarvesterConnect</span></div><p>Revolutionizing harvest operations through technology and trust.</p><div class="social-icons"><a href="#"><i class="fab fa-facebook-f"></i></a><a href="#"><i class="fab fa-twitter"></i></a><a href="#"><i class="fab fa-instagram"></i></a><a href="#"><i class="fab fa-linkedin-in"></i></a></div></div><div class="footer-col"><h4>Quick Links</h4><ul><li><a href="index.html">Home</a></li><li><a href="operators.html">Find Operators</a></li><li><a href="jobs.html">Browse Jobs</a></li><li><a href="#features">Features</a></li></ul></div><div class="footer-col"><h4>Support</h4><ul><li><a href="#">Help Center</a></li><li><a href="#">Safety Tips</a></li><li><a href="#">Terms of Service</a></li><li><a href="#">Privacy Policy</a></li></ul></div><div class="footer-col"><h4>Contact</h4><ul><li><i class="fas fa-phone-alt"></i> +91-98765-43210</li><li><i class="fas fa-envelope"></i> support@harvesterconnect.com</li><li><i class="fas fa-map-marker-alt"></i> Gurugram, HR - 122001</li></ul></div></div><div class="footer-bottom"><p>&copy; 2026 HarvesterConnect. All rights reserved. Empowering Indian Agriculture.</p></div></div></footer>
+
+    <script src="js/app.js"></script>
+    </body>
+    </html>
